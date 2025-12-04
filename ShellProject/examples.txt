@@ -1,0 +1,18 @@
+lspci
+cat filename.txt
+date
+ls
+cp file1.txt /path/to/destination/
+mv file1.txt newname.txt
+rm filename.txt
+mkdir new_directory
+rmdir empty_directory
+chmod +x script.sh
+chown user:group filename.txt
+gzip filename.txt
+find /path/to/search -name "*.txt"
+who
+nano filename.txt
+pico filename.txt
+sort filename.txt
+free
